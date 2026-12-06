@@ -25,7 +25,7 @@ export const site = {
   tagline:
     "Building fintech and billing products end to end, from fast React frontends to Node.js APIs and the pipelines that ship them.",
   about:
-    "Full-stack engineer with 4 years of production experience building fintech and billing platforms with React/Next.js, TypeScript, Node.js, PostgreSQL, MongoDB, and Redis, plus over a year of hands-on DevOps work with Docker, Kubernetes (EKS), Terraform, Ansible, Jenkins, GitHub Actions, and AWS. At Firmwide, I'm the primary engineer on PriceEstimator.ai, a project-fee estimation and billing platform. Before that, at SmartCrowd, I built React/Redux fintech features for 10K+ active users, cut initial load time by 30–45%, and led delivery of the Share Transfer Facility. I build mainly with agentic coding tools (Claude Code, Cursor): I write scoped specs, run parallel agents across backend and frontend work, and review, test, and debug their output before it ships, while personally reviewing all auth, billing, and payment code. Currently on a contract and available to join immediately.",
+    "Full-stack engineer with 4 years of production experience building fintech and billing platforms with React/Next.js, TypeScript, Node.js, PostgreSQL, MongoDB, and Redis, plus over a year of hands-on DevOps work with Docker, Kubernetes (EKS), Terraform, Ansible, Jenkins, GitHub Actions, and AWS. Most recently, at Firmwide (May–Nov 2026), I was the primary engineer on PriceEstimator.ai, a project-fee estimation and billing platform. Before that, at SmartCrowd, I built React/Redux fintech features for 10K+ active users, cut initial load time by 30–45%, and led delivery of the Share Transfer Facility. I build mainly with agentic coding tools (Claude Code, Cursor): I write scoped specs, run parallel agents across backend and frontend work, and review, test, and debug their output before it ships, while personally reviewing all auth, billing, and payment code. My Firmwide contract ended in November 2026, and I'm available to join immediately.",
 } as const;
 
 export const navLinks = [
@@ -92,7 +92,7 @@ export const heroIntro: { text: string; style?: "accent" | "highlight" }[] = [
     text: ": scoped specs, parallel agents, and line-by-line review and testing before anything ships.",
   },
   {
-    text: "\nCurrently on a contract and available to transition into a new role immediately.",
+    text: "\nOpen to new full-stack, frontend, and DevOps roles and available to join immediately.",
     style: "accent",
   },
 ];

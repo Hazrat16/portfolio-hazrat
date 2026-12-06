@@ -27,7 +27,7 @@ export const achievements: Achievement[] = [
     badge: "Ownership",
     subject: "Code to Cloud on a Billing Platform",
     description:
-      "Own the platform end to end: the React frontend, Node.js/Express APIs, Microsoft single sign-on, and the GitHub Actions pipelines that ship Docker builds to staging and production.",
+      "Owned the platform end to end: the React frontend, Node.js/Express APIs, Microsoft single sign-on, and the GitHub Actions pipelines that ship Docker builds to staging and production.",
     icon: Rocket,
     link: { label: "View Experience", href: "/resume" },
   },

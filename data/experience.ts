@@ -11,7 +11,7 @@ export const experiences: Experience[] = [
   {
     role: "Full-Stack Engineer",
     company: "Firmwide — PriceEstimator.ai",
-    period: "May 2026 – Present",
+    period: "May 2026 – Nov 2026",
     employmentType: "Contract",
     location: "USA · Remote",
     bullets: [
@@ -21,7 +21,7 @@ export const experiences: Experience[] = [
       "Architected a domain-driven frontend of about 450 TypeScript/React files with vertical-slice modules and enforced import boundaries.",
       "Added Microsoft single sign-on (MSAL), Microsoft 365 mailbox ingestion through Microsoft Graph, role-based access control, OTP-based invitations, and real-time Socket.IO notifications.",
       "Set up GitHub Actions CI/CD with lint, type-check, and build gates on pull requests, tag-based staging-to-production promotion, multi-stage Docker builds, and environment-specific Nginx reverse-proxy configs.",
-      "Use Claude Code and Cursor as the main development environment: scoped specs, parallel agents across API, UI, and test work guided by CLAUDE.md rule files, and line-by-line review before merging.",
+      "Used Claude Code and Cursor as the main development environment: scoped specs, parallel agents across API, UI, and test work guided by CLAUDE.md rule files, and line-by-line review before merging.",
     ],
   },
   {
